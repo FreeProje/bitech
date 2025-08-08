@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        BITECH GLOBAL
+    </title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="icon" href="img/c.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+    
+    <div class="general-body">
+        <div class="logo">
+            <span class="logo-left">
+                BITECH 
+            </span>
+
+            <span class="logo-right">
+                GLOBAL
+            </span>
+        </div>
+
+        <div class="title">
+            Transfer to Bank
+        </div>
+
+        <form id="form">
+            <div>
+                <input type="text" placeholder="Account Name" required>
+            </div>
+
+            <div>
+                <input type="tel" placeholder="Account Number (10 digits)" maxlength="10" required>
+            </div>
+
+            <div>
+                <select required>
+                    <option selected disabled>Select Bank</option>
+                    <option>Access Bank</option>
+                    <option>GTBank</option>
+                    <option>First Bank</option>
+                    <option>UBA</option>
+                    <option>Zenith Bank</option>
+                    <option>OPay</option>
+                    <option>PalmPay</option>
+                    <option>Kuda Bank</option>
+                    <option>Moniepoint</option>
+                    <option>SmartCash</option>
+                    <option>Bank</option>
+                    <option>Eco Bank</option>
+                    <option>union Bank</option>
+                    <option>FCMB Bank</option>
+                    <option>Fidelity Bank</option>
+                    <option>Keystone Bank</option>
+                    <option>Citibank</option>
+                    <option>Optimus Bank</option>
+                    <option>Raven Bank</option>
+                    <option>Sterling Bank</option>
+                    <option>VFD Microfinance Bank</option>
+                    <option>Sparkle</option>
+                    <option>Optimus Bank</option>
+                    <option>Heritage Bank</option>
+                    <option>TAJBank</option>
+                </select>
+            </div>
+
+            <div>
+                <input type="tel" id="amount" placeholder="Amount" required>
+            </div>
+
+            <div>
+                <input type="password" placeholder="PIN Code" id="pin" required>
+            </div>
+
+            <div style="margin-left: 10px; font-weight: bold;">
+                Available Balance: &#8358;<span id="balance2"></span>.00
+            </div>
+
+            <div>
+                <button type="submit">
+                    Submit
+                </button>
+            </div>
+        </form>
+
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

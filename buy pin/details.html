@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        BITECH GLOBAL
+    </title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="icon" href="img/c.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loading">
+        <div class="spinner"></div>
+    </div>
+    
+    <div class="general-body">
+        <div class="de-top">
+            Bank Transfer
+        </div>
+        <div class="amount">
+            NGN 2,000.00
+        </div>
+
+        <div class="amount-text">
+            Amount to transfer
+        </div>
+        <br>
+
+       <!--<div class="comp-text">
+            Complete this bank transfer to proceed do not use
+             Opay bank transfer
+        </div>-->
+
+        <div class="details-container">
+            <div class="details-flex">
+                <div>
+                    Amount
+                </div>
+
+                <div class="details-flex-right">
+                    <div class="details-rr">
+                        &#8358;<span id="amount">2,000</span>
+                    </div>
+
+                    <div>
+                        <button class="copy-btn" id="amountCopy">
+                            Copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-flex">
+                <div>
+                    Account Number
+                </div>
+
+                <div class="details-flex-right">
+                    <div class="details-rr" id="acctNum">
+                       2352394215
+                    </div>
+
+                    <div>
+                        <button class="copy-btn" id="acctNumCopy">
+                            Copy
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-flex">
+                <div>
+                    Bank Name
+                </div>
+
+                <div class="details-flex-right">
+                    UBA
+                </div>
+            </div>
+
+            <div class="details-flex">
+                <div>
+                    Account Name
+                </div>
+
+                <div class="details-flex-right">
+                   Canon nkwachukwu nnanta
+                </div>
+            </div>
+        </div>
+
+        <div class="comp-text">
+            Kindly proceed with the payment
+             for your PIN code will be sent to your email
+              after complete your transaction.
+        </div>
+
+        <div>
+            <button id="payment">
+                I have made this bank Transfer
+            </button>
+        </div>
+    </div>
+    
+    <script src="js/details.js"></script>
+</body>
+</html>

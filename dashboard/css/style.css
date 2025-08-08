@@ -1,0 +1,173 @@
+body {
+    font-family: "Mulish", sans-serif;
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(248, 248, 248);
+}
+
+.general-body {
+    width: 600px;
+    margin: 20px auto;
+    display: block;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+    .general-body {
+        width: 93%;
+        margin: 20px auto;
+        display: block;
+        padding: 0px;
+    }
+}
+
+.logo {
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(132, 14, 241);
+    font-weight: bolder;
+}
+
+.logo-left {
+    color: white;
+}
+
+.welcome-top {
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    background-color: white;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.bi-person-circle {
+    color: rgb(14, 86, 241);
+    font-size: 30px;
+}
+
+.amount-section {
+    padding: 20px;
+    margin: 20px 0px;
+    background: linear-gradient(rgb(209, 160, 255),rgb(132, 14, 241));
+    border-radius: 20px;
+}
+
+.amount-top-flex {
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.amount-num {
+    margin: 20px 0px;
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.deposit-btn,
+.withdraw-btn {
+    padding: 10px;
+    width: 130px;
+    background-color: white;
+    color: rgb(132, 14, 241);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.action-container {
+    padding: 20px;
+    margin: 40px 0px 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.flex-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0px;
+}
+
+.flex-action2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.flex-action-left {
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bi-arrow-repeat,
+.bi-shop,
+.bi-reception-4,
+.bi-person-rolodex,
+.bi-globe,
+.bi-piggy-bank-fill {
+    font-size: 30px;
+    background-color: rgb(248, 248, 248);
+    padding: 15px;
+    border-radius: 90px;
+}
+
+.welcome-note {
+    position: fixed;
+    top: 30px;
+    left: 20%;
+    right: 20%;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgb(132, 14, 241);
+    display: block;
+}
+
+@media(max-width: 700px) {
+    .welcome-note {
+        position: fixed;
+        top: 30px;
+        left: 20px;
+        right: 20px;  
+        background-color: white;
+        border-radius: 20px;
+        padding: 20px;
+        border: 1px solid rgb(132, 14, 241);
+        display: block;
+    }
+}
+
+.bi-x-lg {
+    text-align: right;
+}
+
+.logo-left2 {
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.logo-right2 {
+    color: rgb(132, 14, 241);
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.lil-note {
+    margin-top: 20px;
+}
